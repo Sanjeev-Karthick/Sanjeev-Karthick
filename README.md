@@ -1,31 +1,34 @@
 <p align="center">
-  <a href="https://cdn.jsdelivr.net/gh/Sanjeev-Karthick/Sanjeev-Karthick@36d1aa600676b3e801a4dbe69131266e62ad2cff/assets/Behind-One-Click.mp4" title="Play Behind One Click · 2 minutes 20 seconds">
+  <a href="https://cdn.jsdelivr.net/gh/Sanjeev-Karthick/Sanjeev-Karthick@bce714c3c2c9f7c582af8c2f179f75c486c88bc1/assets/Behind-One-Click.mp4" title="Play The Second Click · 4:14">
     <picture>
-      <source media="(max-width: 680px)" srcset="./assets/Episode-mobile.webp">
-      <img src="./assets/Episode.webp" width="100%" alt="Sanjeev Karthick · Backend engineer and applied AI developer. How I built one-click checkout on www.samsung.com/us. 30% less checkout time. Watch the 2 minute 20 second episode.">
+      <source media="(max-width: 680px)" srcset="./assets/The-Second-Click-mobile.webp">
+      <img src="./assets/The-Second-Click.webp" width="100%" alt="Sanjeev Karthick · Backend engineering and applied AI. Watch The Second Click, a 4:14 short film about a lost signal, one-click checkout and the engineer behind it.">
     </picture>
   </a>
 </p>
 
 <p align="center">
-  <a href="https://cdn.jsdelivr.net/gh/Sanjeev-Karthick/Sanjeev-Karthick@36d1aa600676b3e801a4dbe69131266e62ad2cff/assets/Behind-One-Click.mp4"><strong>▶ Play Behind One Click</strong></a> &nbsp; · &nbsp;
-  <a href="https://cdn.jsdelivr.net/gh/Sanjeev-Karthick/Sanjeev-Karthick@36d1aa600676b3e801a4dbe69131266e62ad2cff/assets/Behind-One-Click.mp4#t=80.049">Skip to the backend</a> &nbsp; · &nbsp;
-  <a href="#applied-ai">Projects</a> &nbsp; · &nbsp;
+  <a href="https://cdn.jsdelivr.net/gh/Sanjeev-Karthick/Sanjeev-Karthick@bce714c3c2c9f7c582af8c2f179f75c486c88bc1/assets/Behind-One-Click.mp4"><strong>▶ Watch The Second Click · 4:14</strong></a> &nbsp; · &nbsp;
+  <a href="https://cdn.jsdelivr.net/gh/Sanjeev-Karthick/Sanjeev-Karthick@bce714c3c2c9f7c582af8c2f179f75c486c88bc1/assets/Behind-One-Click.mp4#t=131.371">Backend</a> &nbsp; · &nbsp;
+  <a href="https://cdn.jsdelivr.net/gh/Sanjeev-Karthick/Sanjeev-Karthick@bce714c3c2c9f7c582af8c2f179f75c486c88bc1/assets/Behind-One-Click.mp4#t=203.994">AI hackathon</a> &nbsp; · &nbsp;
+  <a href="https://cdn.jsdelivr.net/gh/Sanjeev-Karthick/Sanjeev-Karthick@bce714c3c2c9f7c582af8c2f179f75c486c88bc1/assets/Behind-One-Click.mp4#t=221.033">Side projects</a> &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/sanjeev-karthick/">LinkedIn ↗</a>
 </p>
 
-I’m **Sanjeev Karthick**. I spent 3+ years building cart, checkout and product catalog services for [Samsung’s US online store](https://www.samsung.com/us/). I led the design and development of **one-click checkout** for returning shoppers. It cut checkout time by **30%** and contributed **$6M+ in annual revenue**.
+I’m **Sanjeev Karthick**. I build backend systems and AI tools. I spent 3+ years at **Samsung Electronics America** working on cart, checkout, catalog and customer identity for the [US online store](https://www.samsung.com/us/). My own projects explore how AI agents can find evidence in [private files](https://github.com/Sanjeev-Karthick/agent-bucket) and [financial reports](https://github.com/Sanjeev-Karthick/equity-research-assistant).
 
-### She remembered the phone. She forgot the case.
+### She tapped once. The train went dark.
 
-[On Friday](https://cdn.jsdelivr.net/gh/Sanjeev-Karthick/Sanjeev-Karthick@36d1aa600676b3e801a4dbe69131266e62ad2cff/assets/Behind-One-Click.mp4#t=9.55), Maya buys a lavender Galaxy Z Fold8 and chooses to save her address and payment method. [On Monday](https://cdn.jsdelivr.net/gh/Sanjeev-Karthick/Sanjeev-Karthick@36d1aa600676b3e801a4dbe69131266e62ad2cff/assets/Behind-One-Click.mp4#t=20.638), she comes back for a case. She can check the apartment number, edit either detail or order in one click.
+Maya [buys a Galaxy Z Fold8](https://cdn.jsdelivr.net/gh/Sanjeev-Karthick/Sanjeev-Karthick@bce714c3c2c9f7c582af8c2f179f75c486c88bc1/assets/Behind-One-Click.mp4#t=41.05) on Friday. On Monday, she remembers the case. She [changes delivery to her hotel](https://cdn.jsdelivr.net/gh/Sanjeev-Karthick/Sanjeev-Karthick@bce714c3c2c9f7c582af8c2f179f75c486c88bc1/assets/Behind-One-Click.mp4#t=55.948), checks the new total and taps Buy. The train enters a tunnel before the confirmation arrives. [What happens if her phone tries again?](https://cdn.jsdelivr.net/gh/Sanjeev-Karthick/Sanjeev-Karthick@bce714c3c2c9f7c582af8c2f179f75c486c88bc1/assets/Behind-One-Click.mp4#t=81.13)
 
-In the animated podcast, Maya and host Lena ask [why those extra fields matter](https://cdn.jsdelivr.net/gh/Sanjeev-Karthick/Sanjeev-Karthick@36d1aa600676b3e801a4dbe69131266e62ad2cff/assets/Behind-One-Click.mp4#t=41.987), [what changed at Samsung](https://cdn.jsdelivr.net/gh/Sanjeev-Karthick/Sanjeev-Karthick@36d1aa600676b3e801a4dbe69131266e62ad2cff/assets/Behind-One-Click.mp4#t=54.949) and [how to avoid a duplicate order when a connection drops](https://cdn.jsdelivr.net/gh/Sanjeev-Karthick/Sanjeev-Karthick@36d1aa600676b3e801a4dbe69131266e62ad2cff/assets/Behind-One-Click.mp4#t=65.142).
+I led the design and development of **one-click checkout** over one quarter. We cut checkout time for returning shoppers by **30%**. The feature contributed **$6M+ in annual revenue**. [Watch the results](https://cdn.jsdelivr.net/gh/Sanjeev-Karthick/Sanjeev-Karthick@bce714c3c2c9f7c582af8c2f179f75c486c88bc1/assets/Behind-One-Click.mp4#t=121.772) or [explore the design questions](./assets/Transcript.md#a-closer-look-at-the-design).
 
-<sub>Fictional conversation with two synthetic voices and illustrative screens. &nbsp; <a href="./assets/Transcript.md">Transcript and research sources</a> &nbsp; · &nbsp; <a href="https://github.com/Sanjeev-Karthick/Sanjeev-Karthick/raw/36d1aa600676b3e801a4dbe69131266e62ad2cff/assets/Behind-One-Click.mp4">Download MP4</a></sub>
+<sub>Independent portfolio film with fictional scenes and synthetic voices. &nbsp; <a href="./assets/Transcript.md">Transcript, credits and sources</a> &nbsp; · &nbsp; <a href="https://github.com/Sanjeev-Karthick/Sanjeev-Karthick/raw/bce714c3c2c9f7c582af8c2f179f75c486c88bc1/assets/Behind-One-Click.mp4">Download MP4</a></sub>
 
 <details>
-<summary><strong>What did other sites measure?</strong> · Checkout effort, conversion and time</summary>
+<summary><strong>How does this compare with other stores?</strong></summary>
+
+[Cornell researchers](https://news.cornell.edu/stories/2023/02/one-click-checkout-increases-spending-and-engagement) followed 977 customers at one Asian retailer. In the 15 months after adopting one-click shopping, they spent **28.5% more on average** than before. That finding is specific to that retailer and measures spending per shopper.
 
 [Baymard’s 2024 research](https://baymard.com/research-articles/checkout-flow-average-form-fields) found an average of **11.3 fields** per checkout. How much a shopper has to enter can matter more than how many pages they visit.
 
@@ -33,17 +36,22 @@ In a [separate Stripe A/B test](https://stripe.com/gb/sessions/2024/a-look-under
 
 </details>
 
-## Engineering
+## What I built at Samsung
 
-| Episode chapter | What I changed | Result |
+| In the film | Engineering work | Outcome |
 | :--- | :--- | :--- |
-| [01:23 · Cart](https://cdn.jsdelivr.net/gh/Sanjeev-Karthick/Sanjeev-Karthick@36d1aa600676b3e801a4dbe69131266e62ad2cff/assets/Behind-One-Click.mp4#t=83.393) | I generated order IDs in advance. At 15,000 requests/min, a cart could skip a locked row and claim a free ID instead of waiting. | **80 ms** faster cart creation |
-| [01:40 · Orders](https://cdn.jsdelivr.net/gh/Sanjeev-Karthick/Sanjeev-Karthick@36d1aa600676b3e801a4dbe69131266e62ad2cff/assets/Behind-One-Click.mp4#t=99.75) | I ran independent service calls and fraud checks in parallel, then joined the results before the order proceeded. | **7% higher throughput** at 7,000 requests/min |
-| [01:51 · Alerts](https://cdn.jsdelivr.net/gh/Sanjeev-Karthick/Sanjeev-Karthick@36d1aa600676b3e801a4dbe69131266e62ad2cff/assets/Behind-One-Click.mp4#t=111.405) | I moved back-in-stock alerts to a background queue. Workers reused cached product data across notifications. | **3× faster** processing |
-| [02:00 · Listings](https://cdn.jsdelivr.net/gh/Sanjeev-Karthick/Sanjeev-Karthick@36d1aa600676b3e801a4dbe69131266e62ad2cff/assets/Behind-One-Click.mp4#t=119.714) | I used Playwright to read listings at partner retailers, including Best Buy, and a language model to flag mismatches for review. | **10 hours saved** each week |
-
+| [Cart creation](https://cdn.jsdelivr.net/gh/Sanjeev-Karthick/Sanjeev-Karthick@bce714c3c2c9f7c582af8c2f179f75c486c88bc1/assets/Behind-One-Click.mp4#t=133.869) | I precomputed order IDs and made the cart service skip locked rows so concurrent requests could claim different IDs. | **80 ms faster** at 15,000 requests/min |
+| [Place Order](https://cdn.jsdelivr.net/gh/Sanjeev-Karthick/Sanjeev-Karthick@bce714c3c2c9f7c582af8c2f179f75c486c88bc1/assets/Behind-One-Click.mp4#t=151.443) | I ran fraud checks and independent calls in parallel, then joined their results before the order proceeded. | **7% higher throughput** at 7,000 requests/min |
+| [Stock alerts](https://cdn.jsdelivr.net/gh/Sanjeev-Karthick/Sanjeev-Karthick@bce714c3c2c9f7c582af8c2f179f75c486c88bc1/assets/Behind-One-Click.mp4#t=161.906) | I moved notifications to a background queue and cached frequently requested data. | **3× faster** processing |
+| [Address checks](https://cdn.jsdelivr.net/gh/Sanjeev-Karthick/Sanjeev-Karthick@bce714c3c2c9f7c582af8c2f179f75c486c88bc1/assets/Behind-One-Click.mp4#t=166.962) | I integrated a third-party validator to reduce false rejections of valid addresses. | **$450K+** annual revenue contribution |
+| [Delivery](https://cdn.jsdelivr.net/gh/Sanjeev-Karthick/Sanjeev-Karthick@bce714c3c2c9f7c582af8c2f179f75c486c88bc1/assets/Behind-One-Click.mp4#t=176.285) | I added a signature option to help reduce missing-package complaints. | Helped reduce **NPS detractors by 5%** |
+| [Partner listings](https://cdn.jsdelivr.net/gh/Sanjeev-Karthick/Sanjeev-Karthick@bce714c3c2c9f7c582af8c2f179f75c486c88bc1/assets/Behind-One-Click.mp4#t=181.604) | I combined Playwright and a language model to check product content on retail sites including Best Buy. | **10 hours saved per week** |
+| [Pricing internship](https://cdn.jsdelivr.net/gh/Sanjeev-Karthick/Sanjeev-Karthick@bce714c3c2c9f7c582af8c2f179f75c486c88bc1/assets/Behind-One-Click.mp4#t=195.041) | I built a multithreaded processor for Excel pricing and discount files larger than 2 GB. | **6 hours saved per week** |
 
 ## Applied AI
+
+> **[AI Checkout Pilot ↗](https://www.linkedin.com/posts/activity-7387182033858600960-xOYV) · 2nd place among 50+ teams**  
+> At Samsung’s 2025 US E-Commerce AI Hackathon, my team used RAG and MCP to guide shoppers through checkout and resolve minor cart issues automatically. [See the hackathon scene](https://cdn.jsdelivr.net/gh/Sanjeev-Karthick/Sanjeev-Karthick@bce714c3c2c9f7c582af8c2f179f75c486c88bc1/assets/Behind-One-Click.mp4#t=203.994).
 
 <p align="center">
   <a href="https://github.com/Sanjeev-Karthick/agent-bucket"><img src="./assets/bucket-preview.webp" width="375" alt="Open Agent Bucket. Search S3 files through REST or MCP and trace matches to the source."></a>
@@ -67,9 +75,6 @@ I used Amazon Bedrock to coordinate agents that retrieve prices through Lambda, 
 [System diagram](https://github.com/Sanjeev-Karthick/equity-research-assistant#architecture) · [API examples](https://github.com/Sanjeev-Karthick/equity-research-assistant/blob/main/docs/API.md) · [Agent roles](https://github.com/Sanjeev-Karthick/equity-research-assistant/blob/main/docs/FEATURES.md)
 
 </details>
-
-> **[AI Checkout Pilot ↗](https://www.linkedin.com/posts/activity-7387182033858600960-xOYV) · 2nd place among 50+ teams**  
-> At Samsung’s 2025 US E-Commerce AI Hackathon, my team used RAG and MCP to guide shoppers through checkout and resolve minor cart issues automatically.
 
 ## Tools I work with
 

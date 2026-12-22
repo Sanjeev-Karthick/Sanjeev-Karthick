@@ -1,134 +1,192 @@
-# Behind One Click
+# The Second Click
 
-**Sanjeev Karthick** · [Watch the animated podcast](https://cdn.jsdelivr.net/gh/Sanjeev-Karthick/Sanjeev-Karthick@36d1aa600676b3e801a4dbe69131266e62ad2cff/assets/Behind-One-Click.mp4) · [GitHub profile](https://github.com/Sanjeev-Karthick)
+[Watch the film](https://cdn.jsdelivr.net/gh/Sanjeev-Karthick/Sanjeev-Karthick@bce714c3c2c9f7c582af8c2f179f75c486c88bc1/assets/Behind-One-Click.mp4) · [Sanjeev Karthick](https://github.com/Sanjeev-Karthick) · [Engineering notes](#a-closer-look-at-the-design)
 
-Lena and Maya are fictional characters voiced with speech synthesis. This episode illustrates my engineering work on [Samsung’s US online store](https://www.samsung.com/us/). The dialogue, sample screens, IDs and retailer listings are illustrative. The shopper’s comments are scripted.
+Maya taps Buy just before a train enters a tunnel. Her phone loses its connection. An engineer in Chennai has spent a quarter working on the journey behind that tap.
 
-[Sources and measurement notes](#sources-and-measurement-notes)
+This independent short dramatizes my portfolio. The customer, dialogue, screens, order values, train journey and event imagery are fictional. The engineer is an illustrated character with a scripted voice. The retry and repricing scenes explore design choices. They do not document a Samsung incident or disclose its internal implementation.
 
-## [00:00](https://cdn.jsdelivr.net/gh/Sanjeev-Karthick/Sanjeev-Karthick@36d1aa600676b3e801a4dbe69131266e62ad2cff/assets/Behind-One-Click.mp4#t=0) The forgotten case
+## [0:00 · The tunnel](https://cdn.jsdelivr.net/gh/Sanjeev-Karthick/Sanjeev-Karthick@bce714c3c2c9f7c582af8c2f179f75c486c88bc1/assets/Behind-One-Click.mp4)
 
-*Lena and Maya sit across from each other in a recording studio.*
+*Rain streaks the window. A finger touches the screen.*
 
-**Lena**  
-Maya, you forgot something.
+**Maya**  I tapped it once.
 
-**Maya**  
-Oh, the case! I bought the phone and forgot the case.
+**Maya**  Then we hit the tunnel.
 
-**Lena**  
-So you had to do checkout all over again?
+**Maya**  Did I just buy two?
 
-**Maya**  
-That’s what I thought. Watch this.
+## [0:09 · One quarter in Chennai](https://cdn.jsdelivr.net/gh/Sanjeev-Karthick/Sanjeev-Karthick@bce714c3c2c9f7c582af8c2f179f75c486c88bc1/assets/Behind-One-Click.mp4#t=9.919)
 
-## [00:10](https://cdn.jsdelivr.net/gh/Sanjeev-Karthick/Sanjeev-Karthick@36d1aa600676b3e801a4dbe69131266e62ad2cff/assets/Behind-One-Click.mp4#t=9.55) Friday · Save by choice
+**Narrator**  To answer Maya, we need to go back one quarter.
 
-*Maya selects two separate options to save her shipping address and payment method before placing her order.*
+**Narrator**  And halfway around the world.
 
-**Maya**  
-Friday, I ordered the lavender Galaxy Z Fold8. I typed in my address and my card details. I chose to save the address, and the card. Then I placed my order.
+**Narrator**  Chennai. Sanjeev Karthick, software engineer.
 
-## [00:21](https://cdn.jsdelivr.net/gh/Sanjeev-Karthick/Sanjeev-Karthick@36d1aa600676b3e801a4dbe69131266e62ad2cff/assets/Behind-One-Click.mp4#t=20.638) Monday · One click
+**Narrator**  He spent over three years building Samsung’s US online store.
 
-*The case checkout shows a saved address, a masked card and an Edit link beside each. Maya selects Buy in one click.*
+**Narrator**  He led a quarter-long project to take repeat checkout down to one click.
 
-**Lena**  
-And on Monday?
+**Engineer**  The easy part? Drawing the button.
 
-**Maya**  
-I found the case. Look, there’s my apartment number.
+**Engineer**  The hard part is knowing when you can trust it.
 
-**Lena**  
-Hang on. Can you still change where it goes?
+**Engineer**  I had one quarter to get the whole journey right, from the first order to the next.
 
-**Maya**  
-Yep. Right there. But I’m home this week, so… One click. Done.
+**Engineer**  What if she saved her card, but never agreed to save her address?
 
-## [00:32](https://cdn.jsdelivr.net/gh/Sanjeev-Karthick/Sanjeev-Karthick@36d1aa600676b3e801a4dbe69131266e62ad2cff/assets/Behind-One-Click.mp4#t=32.17) Sanjeev’s role
+## [0:41 · Friday’s order](https://cdn.jsdelivr.net/gh/Sanjeev-Karthick/Sanjeev-Karthick@bce714c3c2c9f7c582af8c2f179f75c486c88bc1/assets/Behind-One-Click.mp4#t=41.05)
 
-*Sanjeev Karthick led design and development of one-click checkout for returning shoppers.*
+**Maya**  Friday morning, I ordered a lavender Galaxy Z Fold8.
 
-**Lena**  
-That’s the checkout Sanjeev Karthick led, from design through implementation. He built it for Samsung’s US online store.
+*Maya enables two independent settings on her first order.*
 
-**Maya**  
-Why does saving a little typing matter?
+**Maya**  Save my address? Sure.
 
-## [00:42](https://cdn.jsdelivr.net/gh/Sanjeev-Karthick/Sanjeev-Karthick@36d1aa600676b3e801a4dbe69131266e62ad2cff/assets/Behind-One-Click.mp4#t=41.987) What other sites measured
+**Maya**  Save my payment method? That too.
 
-*Baymard measured an average of 11.3 fields. Stripe compared offering Link with its regular checkout in a separate test.*
+## [0:50 · Monday’s change of address](https://cdn.jsdelivr.net/gh/Sanjeev-Karthick/Sanjeev-Karthick@bce714c3c2c9f7c582af8c2f179f75c486c88bc1/assets/Behind-One-Click.mp4#t=50.213)
 
-**Lena**  
-Baymard counted over eleven fields in the average checkout. And in a separate test across businesses with lots of repeat buyers, Stripe saw returning shoppers convert 14% more often when offered Link.
+**Maya**  By Monday I’d packed the phone, the charger, the tickets…
 
-## [00:55](https://cdn.jsdelivr.net/gh/Sanjeev-Karthick/Sanjeev-Karthick@36d1aa600676b3e801a4dbe69131266e62ad2cff/assets/Behind-One-Click.mp4#t=54.949) Samsung US results
+**Maya**  And completely forgotten the case.
 
-*The two project metrics cover time spent checking out and annual revenue contribution.*
+**Maya**  There’s my card. Wait. That’s my home address.
 
-**Maya**  
-Okay, what changed at Samsung?
+**Maya**  I need this at the hotel.
 
-**Lena**  
-For returning shoppers, checkout took 30% less time. The feature contributed over six million dollars in annual revenue.
+*The old quote expires. The button pauses while delivery and tax are recalculated.*
 
-## [01:05](https://cdn.jsdelivr.net/gh/Sanjeev-Karthick/Sanjeev-Karthick@36d1aa600676b3e801a4dbe69131266e62ad2cff/assets/Behind-One-Click.mp4#t=65.142) When saved details change
+**Engineer**  Change one address, and the delivery options can change.
 
-*These are general design questions. In the example, a retry of the same request resolves to the original order ID.*
+**Engineer**  So can the tax. Which total did she actually agree to?
 
-**Maya**  
-All that, just by remembering my card?
+**Engineer**  If the quote changes, pause. Show the new total before taking payment.
 
-**Lena**  
-Well, what if your card expires? Or the price changes? You need a way to fix the details before you pay. And if the connection drops, a retry shouldn’t create a second order.
+**Narrator**  That’s the catch with a shortcut. It still needs a way back.
 
-**Maya**  
-So, what’s happening behind that button?
+*Maya reviews an express delivery quote for her hotel.*
 
-## [01:20](https://cdn.jsdelivr.net/gh/Sanjeev-Karthick/Sanjeev-Karthick@36d1aa600676b3e801a4dbe69131266e62ad2cff/assets/Behind-One-Click.mp4#t=80.049) Inside the backend
+**Maya**  Hotel. Tomorrow. Right price.
 
-*The conversation cuts to animated system diagrams.*
+**Maya**  Buy.
 
-**Lena**  
-Let’s follow a request through Sanjeev’s backend work.
+## [1:21 · The missing reply](https://cdn.jsdelivr.net/gh/Sanjeev-Karthick/Sanjeev-Karthick@bce714c3c2c9f7c582af8c2f179f75c486c88bc1/assets/Behind-One-Click.mp4#t=81.13)
 
-## [01:23](https://cdn.jsdelivr.net/gh/Sanjeev-Karthick/Sanjeev-Karthick@36d1aa600676b3e801a4dbe69131266e62ad2cff/assets/Behind-One-Click.mp4#t=83.393) Cart creation
+*In a server corridor, runners represent requests. A retry carries the same key as the original attempt.*
 
-*Cart A holds a lock on order ID 481. Cart B skips the locked row and claims ID 482. Cart creation latency fell 15%.*
+**Narrator**  Now imagine the order goes through, but the reply never reaches the train.
 
-**Lena**  
-First, the cart. Two requests reach for the same order ID. One holds the lock. The other waits. Sanjeev prepared IDs in advance so the second cart could skip the locked row. At 15,000 requests a minute, cart creation was 80 milliseconds faster.
+**Engineer**  Two identical baskets could be two real purchases.
 
-## [01:40](https://cdn.jsdelivr.net/gh/Sanjeev-Karthick/Sanjeev-Karthick@36d1aa600676b3e801a4dbe69131266e62ad2cff/assets/Behind-One-Click.mp4#t=99.75) Place Order API
+**Engineer**  It’s the attempt you have to recognize.
 
-*The service call and fraud check start together. The order waits for both responses. Peak traffic reached 7,000 requests per minute.*
+**Narrator**  One way to do it? Give that attempt a unique key.
 
-**Lena**  
-Next, placing the order. Watch the fraud check wait its turn. Sanjeev ran independent calls in parallel, then waited for both results. Same checks. Seven percent more throughput.
+**Narrator**  Keep the result. If the same request comes back, return the first order.
 
-## [01:51](https://cdn.jsdelivr.net/gh/Sanjeev-Karthick/Sanjeev-Karthick@36d1aa600676b3e801a4dbe69131266e62ad2cff/assets/Behind-One-Click.mp4#t=111.405) Stock alerts
+**Narrator**  A deliberate second purchase gets a new key.
 
-*Background workers can reuse a product lookup for several alerts.*
+**Maya**  Come on…
 
-**Lena**  
-Stock alerts had a different problem. Repeated lookups. He queued the jobs and reused cached data. Processing tripled in speed.
+*The phone shows one confirmation for order 0418.*
 
-## [02:00](https://cdn.jsdelivr.net/gh/Sanjeev-Karthick/Sanjeev-Karthick@36d1aa600676b3e801a4dbe69131266e62ad2cff/assets/Behind-One-Click.mp4#t=119.714) Product checks
+**Maya**  One confirmation. One case.
 
-*The illustrated catalog lists 256 GB while the same SKU on a partner page says 512 GB. The mismatch goes to a reviewer.*
+## [1:47 · What a second is worth](https://cdn.jsdelivr.net/gh/Sanjeev-Karthick/Sanjeev-Karthick@bce714c3c2c9f7c582af8c2f179f75c486c88bc1/assets/Behind-One-Click.mp4#t=107.496)
 
-**Lena**  
-And here’s a mismatch a shopper might miss. The same model, two different storage sizes. Sanjeev used Playwright to read retailer pages, and a language model to flag differences. That saved the team ten hours a week.
+**Narrator**  There’s a reason retailers care about those seconds.
 
-## [02:13](https://cdn.jsdelivr.net/gh/Sanjeev-Karthick/Sanjeev-Karthick@36d1aa600676b3e801a4dbe69131266e62ad2cff/assets/Behind-One-Click.mp4#t=132.697) Back in the studio
+**Narrator**  At one Asian retailer, Cornell researchers followed 977 one-click shoppers.
 
-*The phone is sitting on the studio table.*
+**Narrator**  Their spending rose 28.5% on average after signing up.
 
-**Lena**  
-So, Maya. Did the case fit?
+**Narrator**  At Samsung US, Sanjeev’s team cut repeat checkout time by 30%.
 
-**Maya**  
-Perfectly. Now, where did I put the phone?
+**Narrator**  The feature contributed over six million dollars in annual revenue.
+
+## [2:11 · A race for the lock](https://cdn.jsdelivr.net/gh/Sanjeev-Karthick/Sanjeev-Karthick@bce714c3c2c9f7c582af8c2f179f75c486c88bc1/assets/Behind-One-Click.mp4#t=131.371)
+
+**Narrator**  But Maya’s order was one of thousands.
+
+**Narrator**  At peak, the cart service saw 15,000 requests a minute.
+
+*Two carts compete for the same row. A second free ID gives the waiting cart another route.*
+
+**Engineer**  Two carts reach for the same order ID. One gets the lock.
+
+**Engineer**  Why make the other one wait?
+
+**Narrator**  Sanjeev prepared IDs ahead of time and let carts skip locked rows.
+
+**Narrator**  That shaved 80 milliseconds off cart creation.
+
+**Narrator**  Then he ran fraud checks alongside independent service calls.
+
+**Engineer**  Start them together. Wait for both.
+
+**Narrator**  Seven percent more throughput at 7,000 requests a minute.
+
+## [2:41 · Behind the store](https://cdn.jsdelivr.net/gh/Sanjeev-Karthick/Sanjeev-Karthick@bce714c3c2c9f7c582af8c2f179f75c486c88bc1/assets/Behind-One-Click.mp4#t=161.906)
+
+**Narrator**  For stock alerts, he queued the work and reused cached data. Three times faster.
+
+**Narrator**  A perfectly good address could still get rejected.
+
+**Narrator**  His address validation work contributed over $450,000 in annual revenue.
+
+**Narrator**  He added a signature option for deliveries. Detractors fell five percent.
+
+**Narrator**  Other clues were hiding in plain sight.
+
+*An illustrative catalog comparison flags a mismatch between 256 GB and 512 GB.*
+
+**Engineer**  Same model. Same color. Different storage.
+
+**Narrator**  He paired Playwright with a language model to check partner listings, including Best Buy.
+
+**Narrator**  Ten hours of manual work saved every week.
+
+**Narrator**  He’d started as an intern, processing pricing files of over two gigabytes.
+
+**Narrator**  Parallel workers saved the pricing team six hours a week.
+
+## [3:23 · The hackathon](https://cdn.jsdelivr.net/gh/Sanjeev-Karthick/Sanjeev-Karthick@bce714c3c2c9f7c582af8c2f179f75c486c88bc1/assets/Behind-One-Click.mp4#t=203.994)
+
+**Narrator**  In 2025, a hackathon turned the question around.
+
+**Engineer**  What if the cart could help fix itself?
+
+**Narrator**  His team built AI Checkout Pilot.
+
+**Narrator**  It retrieved guidance and called tools to resolve small cart problems.
+
+*The team celebrates a runner-up finish.*
+
+**Narrator**  More than fifty teams. Second place.
+
+## [3:41 · Beyond Samsung](https://cdn.jsdelivr.net/gh/Sanjeev-Karthick/Sanjeev-Karthick@bce714c3c2c9f7c582af8c2f179f75c486c88bc1/assets/Behind-One-Click.mp4#t=221.033)
+
+**Narrator**  Beyond Samsung, Sanjeev kept following the evidence.
+
+**Engineer**  An agent gives you an answer. Where did it come from?
+
+**Narrator**  With Agent Bucket, he made files in object storage searchable, down to the original passage.
+
+**Narrator**  In his Equity Research Assistant, separate agents chase prices, filings and news.
+
+**Narrator**  A supervisor brings the evidence together in one brief.
+
+*Back on the train, Maya checks her order.*
+
+**Maya**  Found it.
+
+**Maya**  Now, where did I put my ticket?
+
+## [4:06 · Closing credits](https://cdn.jsdelivr.net/gh/Sanjeev-Karthick/Sanjeev-Karthick@bce714c3c2c9f7c582af8c2f179f75c486c88bc1/assets/Behind-One-Click.mp4#t=246.545)
+
+**Narrator**  Sanjeev Karthick. Backend systems and applied AI.
 
 ## A closer look at the design
 
@@ -142,9 +200,30 @@ The following examples explain engineering tradeoffs using Maya’s order. They 
 
 [Amazon Builders’ Library on safe retries](https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/) explains why matching a request ID is more reliable than guessing from two identical carts.
 
+### What would I test?
+
+- **Only one detail saved.** Offer the usual checkout path with the known field already filled. Leave the missing permission off.
+- **Price changed in another tab.** Revalidate the quote at submission. If the total changed, ask for confirmation again.
+- **Two requests in flight.** Claim the attempt key atomically for the signed-in customer. Reuse the same key when retrying the same purchase. Handle an in-progress request separately from one with a completed result.
+- **A payment succeeded but the response timed out.** Reconcile the payment status before attempting another charge. A local database record alone cannot tell you what an external provider did.
+
+The retry example and the cart performance work address different problems. An attempt key identifies repeated submissions of one purchase. A pool of precomputed order IDs lets unrelated carts make progress concurrently.
+
 ## Sources and measurement notes
 
+- **Timeline and impact.** I led the feature over one quarter. The $6M+ figure is the annual revenue contribution I report for the feature. The 30% reduction concerns checkout time for returning shoppers. The $450K+ figure belongs to address validation. I keep the two revenue contributions separate because their attribution can overlap.
+- [Cornell Chronicle, 2023](https://news.cornell.edu/stories/2023/02/one-click-checkout-increases-spending-and-engagement) describes a study of 977 people at one Asian retailer. Average spending rose 28.5% over the 15 months after enrollment relative to earlier spending. This is a separate study from the Samsung results.
 - [Baymard Institute, June 2024](https://baymard.com/research-articles/checkout-flow-average-form-fields) measured 11.3 fields on average. The amount of information a shopper must handle can matter more than how many screens they visit.
 - [Stripe Sessions, 2024](https://stripe.com/gb/sessions/2024/a-look-under-stripes-hood-using-data-to-demystify-payments) reported an average 14% relative lift in conversion among returning users in an A/B test of Link at businesses with many repeat customers. This measures the share of shoppers completing purchases.
-- **My Samsung US project** measured a different outcome. Checkout time for returning shoppers fell 30%. The feature contributed $6M+ in annual revenue. These figures come from my project experience and I report them separately from the industry studies.
 - [Samsung Galaxy Z Fold8](https://www.samsung.com/in/smartphones/galaxy-z-fold8/) provided the product reference for this animation. The illustrated storefront represents the US shopping journey.
+
+- [AI Checkout Pilot](https://www.linkedin.com/posts/activity-7387182033858600960-xOYV) was our team's runner-up submission at Samsung’s 2025 US E-Commerce AI Hackathon.
+- [Agent Bucket](https://github.com/Sanjeev-Karthick/agent-bucket) and [Equity Research Assistant](https://github.com/Sanjeev-Karthick/equity-research-assistant) are my independent projects.
+
+## Production credits
+
+Original generated illustrations, animated interfaces, a synthesized score and three synthetic voices using Kokoro. Character close-ups use illustrated stills with camera movement, lighting and effects. The running and typing figures use skeletal motion capture.
+
+Motion data from the [Carnegie Mellon University Graphics Lab Motion Capture Database](http://mocap.cs.cmu.edu/), supported by NSF grant 0196217. Clips 02_03 and 79_85 via the [BVH distribution](https://github.com/una-dinosauria/cmu-mocap), converted by Bruce Hahne.
+
+This personal film is independent of Samsung and its retail partners.
