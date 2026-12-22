@@ -1,10 +1,10 @@
-![Sanjeev Karthick — Software Engineer • Backend systems and applied AI • Previously at Samsung Electronics](./portfolio.svg)
+![Sanjeev Karthick — Software Engineer • Backend systems and applied AI • 3+ years of engineering experience at Samsung](./portfolio.svg)
 
 <p align="center">
   <a href="#projects"><strong>Projects</strong></a>　 /　 <a href="#engineering"><strong>Engineering stories</strong></a>　 /　 <a href="#stack"><strong>Stack</strong></a>　 /　 <a href="https://www.linkedin.com/in/sanjeev-karthick/"><strong>LinkedIn ↗</strong></a>
 </p>
 
-I spent **3+ years at Samsung** building cart and checkout services for [Samsung’s US online store](https://www.samsung.com/us/). Now I’m building tools that help AI agents search files and work with live data.
+I build backend systems and AI applications. I have **3+ years of experience** building high-traffic cart and checkout services for [Samsung’s US online store](https://www.samsung.com/us/). My AI projects help agents search files and work with live data.
 
 <table>
 <tr>
