@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 332" width="1080" height="332">
+<title>Sanjeev Karthick • Backend systems and applied AI</title>
+<defs>
+<radialGradient id="bg" cx="82%" cy="50%" r="70%"><stop stop-color="#173867"/><stop offset="1" stop-color="#090f20"/></radialGradient>
+<linearGradient id="edge"><stop stop-color="#51f4d1"/><stop offset="1" stop-color="#9a8aff"/></linearGradient>
+<pattern id="grid" width="44" height="24" patternUnits="userSpaceOnUse"><path d="M0 12L22 0 44 12 22 24Z" fill="none" stroke="#94bdff" opacity=".13"/></pattern>
+<clipPath id="box"><rect width="1080" height="332" rx="24"/></clipPath>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#f7faff}.mono{font-family:monospace;letter-spacing:2px;font-size:17px;fill:#60f6d7}.wire{stroke-dasharray:9 38;animation:flow 3s linear infinite}@keyframes flow{to{stroke-dashoffset:-94}}@media(prefers-reduced-motion:reduce){.wire{animation:none}}</style></defs>
+<g clip-path="url(#box)">
+<rect width="1080" height="332" fill="url(#bg)"/>
+<path d="M580 0H1080V332H580L730 166Z" fill="url(#grid)"/>
+<text x="52" y="64" class="mono">SK  /  SOFTWARE ENGINEER</text>
+<text x="48" y="150" font-size="73" font-weight="700" letter-spacing="-3">Sanjeev Karthick</text>
+<text x="52" y="202" font-size="33" style="fill:#c1d3ef">Backend systems &amp; applied AI</text>
+<rect x="52" y="246" width="64" height="4" fill="url(#edge)"/>
+<text x="52" y="292" font-size="22" style="fill:#aebedc">Previously at Samsung Electronics</text>
+<path d="M577 247L696 182 850 266 1090 135" stroke="#5477ae" fill="none"/><path d="M577 247L696 182 850 266 1090 135" class="wire" stroke="#6efae6" stroke-width="3" fill="none"/><path d="M660 -8L850 96 1050 -13" stroke="#5477ae" fill="none"/><path d="M660 -8L850 96 1050 -13" class="wire" stroke="#6efae6" stroke-width="3" fill="none"/><path d="M650 342L850 233 1084 361" stroke="#5477ae" fill="none"/><path d="M650 342L850 233 1084 361" class="wire" stroke="#6efae6" stroke-width="3" fill="none"/>
+<g transform="translate(850 219)"><path d="M-135 0v19L0 92l135-73V0" fill="#111733" stroke="#a187ff" stroke-width="2"/><path d="M-135 0L0-73 135 0 0 73Z" fill="#302c5c" stroke="url(#edge)" stroke-width="2.5"/><circle cx="79" cy="40" r="3" fill="#74ffdd"/><circle cx="91" cy="33.5" r="3" fill="#74ffdd"/><circle cx="103" cy="27" r="3" fill="#74ffdd"/></g><g transform="translate(850 159)"><path d="M-135 0v19L0 92l135-73V0" fill="#111733" stroke="#8fb0ff" stroke-width="2"/><path d="M-135 0L0-73 135 0 0 73Z" fill="#233b69" stroke="url(#edge)" stroke-width="2.5"/><circle cx="79" cy="40" r="3" fill="#74ffdd"/><circle cx="91" cy="33.5" r="3" fill="#74ffdd"/><circle cx="103" cy="27" r="3" fill="#74ffdd"/></g><g transform="translate(850 99)"><path d="M-135 0v19L0 92l135-73V0" fill="#111733" stroke="#59f5d3" stroke-width="2"/><path d="M-135 0L0-73 135 0 0 73Z" fill="#164158" stroke="url(#edge)" stroke-width="2.5"/><circle cx="79" cy="40" r="3" fill="#74ffdd"/><circle cx="91" cy="33.5" r="3" fill="#74ffdd"/><circle cx="103" cy="27" r="3" fill="#74ffdd"/></g>
+<path d="M823 83l-31 16 31 16m54-32 31 16-31 16m-15-42-24 52" fill="none" stroke="#8bffe5" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</g></svg>
